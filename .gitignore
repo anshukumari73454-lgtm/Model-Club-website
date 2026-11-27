@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Parcel production build
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
