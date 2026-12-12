@@ -1,0 +1,22 @@
+.section-title {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-title__label {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.section-title h2 {
+  margin: 8px 0 12px;
+}
+
+.section-title p {
+  max-width: 600px;
+  margin: 0 auto;
+}

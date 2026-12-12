@@ -1,0 +1,7 @@
+/* auto-fit + minmax: as many columns as fit, each at least 240px wide.
+   Desktop shows 3-4 per row, tablets 2, phones 1. No media query needed. */
+.what-we-do__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
