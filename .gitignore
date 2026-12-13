@@ -4,6 +4,9 @@ node_modules/
 # Parcel production build
 dist/
 
+# Parcel cache (temporary build files)
+.parcel-cache/
+
 # Environment variables
 .env
 .env.local

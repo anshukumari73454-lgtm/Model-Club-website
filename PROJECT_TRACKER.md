@@ -50,3 +50,5 @@ Not Started · In Progress · Testing · Completed · Blocked
 ## Change log
 
 - 2026-12-13: Tracker created. T0.1 completed and merged.
+
+- 2026-12-13: Chore: stopped tracking .parcel-cache and added it to .gitignore.
